@@ -1,0 +1,14 @@
+numpy
+opencv-python
+matplotlib
+tensorflow>=2.0
+keras
+scikit-learn
+pickle-mixin
+googletrans==3.1.0a0
+scipy
+imutils
+Pillow
+streamlit
+plotly
+pandas
